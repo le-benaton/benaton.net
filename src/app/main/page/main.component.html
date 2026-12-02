@@ -1,13 +1,15 @@
-<header>
-  <div class="logo-area">
-    <a href="/" class="logo-brand">
-      <img src="/assets/images/logo.svg" [alt]="title" decoding="async" height="16" width="16" />
-    </a>
-    <a href="#menu-reserved" class="logo-area-reserved">
-      <ion-icon name="bookmark"></ion-icon>
-      <span>ご予約</span>
-    </a>
-  </div>
+<div class="restaurant-introduction">
+  <header>
+    <div class="logo-area">
+      <a href="/" class="logo-brand">
+        <img src="/assets/images/logo.svg" [alt]="title" decoding="async" height="16" width="16" />
+      </a>
+      <a href="#menu-reserved" class="logo-area-reserved">
+        <ion-icon name="bookmark"></ion-icon>
+        <span>ご予約</span>
+      </a>
+    </div>
+  </header>
   <h1 class="title">{{ title }}</h1>
   <nav>
     <ul>
@@ -25,7 +27,7 @@
       </li>
     </ul>
   </nav>
-</header>
+</div>
 
 <main>
   <section class="main-visual">
@@ -347,7 +349,7 @@
     </div>
   </section>
 </main>
-<footer>
+<div class="company-information">
   <section>
     <div class="wrap">
       <h1>le benaton</h1>
@@ -381,7 +383,7 @@
       </table>
     </div>
   </section>
-</footer>
+</div>
 <section class="toast-area">
   @if (this.dayAccess() > 0) {
     <a [class]="this.presentToastAccess() ? 'toast open' : 'toast hide'" (click)="this.presentToastAccess.set(false)">
